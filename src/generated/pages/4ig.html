@@ -1,0 +1,106 @@
+<!-- Made by tools/sync.mjs from the demo. Change the demo, then run: npm run sync -->
+<section class="journey" id="story" aria-label="How 4iG works" data-scene="journey" data-tone="dark">
+      <div class="pins" id="pins" aria-hidden="true"></div>
+      <div class="panels">
+        <div class="panel opening">
+          <div class="panel-text">
+            <svg class="hero-mark" role="img" aria-label="4iG"><use href="#logo-4ig"/></svg>
+            <h1>Govern your data where it lives</h1>
+            <p>4iG finds, classifies and acts on sensitive data across your systems, without moving it.</p>
+            <p class="actions"><a class="btn" [routerLink]="[]" fragment="contact">Book a demo</a> <a class="btn quiet" [routerLink]="[]" fragment="try">Try it yourself</a></p>
+          </div>
+          <img class="still" src="/assets/stills/hall.webp" alt="A long server hall with a frame of light scanning the racks." width="1400" height="875" loading="lazy">
+        </div>
+        <article class="panel ">
+          <div class="panel-text"><h2>Connect</h2><p>4iG plugs into the systems you already run, with more than 50 connectors. Nothing is copied first.</p></div>
+          <img class="still" src="/assets/stills/connect.webp" alt="Server racks on both sides of a data hall, each one a system you use." width="1400" height="875" loading="lazy">
+        </article>
+        <article class="panel ">
+          <div class="panel-text"><h2>Analyze</h2><p>AI reads every file in place and flags the ones that hold personal data. Here, they turn red.</p></div>
+          <img class="still" src="/assets/stills/analyze.webp" alt="The racks that hold sensitive data glow red." width="1400" height="875" loading="lazy">
+        </article>
+        <article class="panel ">
+          <div class="panel-text"><h2>Organize</h2><p>Thousands of loose files go in. Sorted files come out, with the sensitive parts already covered.</p></div>
+          <img class="still" src="/assets/stills/stream.webp" alt="Loose files tumble into a glowing metal ring and leave it in neat rows." width="1400" height="875" loading="lazy">
+        </article>
+        <article class="panel ">
+          <div class="panel-text"><h2>Every file gets a rule</h2><p>Tags and a retention policy travel with each file, so you can always show why you kept it.</p></div>
+          <img class="still" src="/assets/stills/rows.webp" alt="Neat rows of files after the ring." width="1400" height="875" loading="lazy">
+        </article>
+        <article class="panel light">
+          <div class="panel-text"><h2>Act</h2><p>Redact it, put it on legal hold or dispose of it, right where it already sits. Every action is recorded.</p></div>
+          <img class="still" src="/assets/stills/glass.webp" alt="Glass documents being read by a beam of light, with personal details blacked out." width="1400" height="875" loading="lazy">
+        </article>
+      </div>
+      <div class="dock"><ol class="steps" aria-label="Steps">
+        <li><button type="button">Connect</button></li>
+        <li><button type="button">Analyze</button></li>
+        <li><button type="button">Organize</button></li>
+        <li><button type="button">Act</button></li>
+      </ol></div>
+    </section>
+
+    <section class="try" data-tone="light" id="try" aria-labelledby="try-h">
+      <div class="wrap">
+        <div class="intro"><h2 id="try-h">Now try it yourself</h2>
+        <p class="lead">This letter holds ten pieces of personal data. Find them, then choose what to hide.</p></div>
+        <div class="try-grid">
+          <div class="paper">
+            <p class="paper-head"><span>Salary_letter.docx</span><span class="demo-tag">Demo data</span></p>
+            <div id="try-doc" class="doc"><p>The live demo needs JavaScript. Turn it on to try redaction.</p></div>
+          </div>
+          <div id="try-panel" class="try-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore" data-tone="dark" id="explore" aria-labelledby="explore-h">
+      <div class="wrap">
+        <h2 id="explore-h">Inside the app</h2>
+        <p class="lead">Three screens, one place to work. Click the sources, domains and files to see them respond.</p>
+        <div class="tabs" role="tablist" aria-label="4iG screens">
+          <button type="button" role="tab" id="tab-overview" aria-controls="app-mount" data-screen="overview" aria-selected="true">Overview<span>See what needs attention</span></button>
+          <button type="button" role="tab" id="tab-connections" aria-controls="app-mount" data-screen="connections" aria-selected="false" tabindex="-1">Connections<span>See who data is shared with</span></button>
+          <button type="button" role="tab" id="tab-review" aria-controls="app-mount" data-screen="review" aria-selected="false" tabindex="-1">Review &amp; Redact<span>Fix what you find</span></button>
+        </div>
+        <div class="tilt"><div id="app-mount" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"><p>The app preview needs JavaScript.</p></div></div>
+      </div>
+    </section>
+
+    <!-- more -->
+    <section class="truth" id="truth" data-tone="light"><div class="wrap"><div><h2>One version of the truth</h2><p class="lead">When data sits in separate systems, copies disagree and nobody knows which one is right. 4iG gives everyone one joined-up view, with a record of what happened to each file.</p><h3>Then shrink the DUMB</h3><p>That is your Data Under Management Budget: what it costs to keep everything. Clear out what nobody needs, and cost and risk both go down.</p></div>
+      <div class="pile-box"><p class="pile-count" role="status"></p><div class="pile" aria-hidden="true"><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="k"></i><i data-k="t"></i><i data-k="t"></i><i data-k="o"></i><i data-k="o"></i><i data-k="r"></i><i data-k="r"></i><i data-k="r"></i></div><p class="pile-ask">What would you clear out?</p><div class="pile-btns"><button type="button" data-kind="r" aria-pressed="false"><b>Redundant</b><span>Copies</span></button><button type="button" data-kind="o" aria-pressed="false"><b>Obsolete</b><span>Out of date</span></button><button type="button" data-kind="t" aria-pressed="false"><b>Trivial</b><span>No business value</span></button></div></div></div></section>
+    <section class="caps sky" data-tone="light"><div class="wrap"><div class="caps-side"><h2>What you can do with it</h2><h3>What you gain</h3><ul class="gain"><li>Less manual work</li><li>Lower risk</li><li>Lower cost</li><li>Time back</li><li>One source of truth</li><li>Ready for new rules</li><li>Smoother operations</li></ul></div><ul class="caps-list"><li><h3>Search everything at once</h3><p>One search across files, databases and scanned pages, with analysis tools built in.</p></li><li><h3>Charts you can explore</h3><p>Click into interactive charts to spot trends, links and odd ones out.</p></li><li><h3>Meaning, not just words</h3><p>AI picks up people, organizations and sentiment, flags personal data and predicts what is relevant.</p></li><li><h3>Tag it, then track it</h3><p>Label one file, a batch or everything. See who opens, changes or shares it in real time.</p></li><li><h3>A full audit trail</h3><p>Every step is recorded, from the first scan to the final export or deletion.</p></li><li><h3>Templates you can reuse</h3><p>Set a solution up once, then repeat it the same way every time.</p></li><li><h3>Connect without exports</h3><p>Email, documents, social media and cloud storage connect directly. Need another? We can build it.</p></li><li><h3>Solutions built in</h3><p>Legal hold, early case assessment, breach review, redaction, risk assessment and compliance monitoring.</p></li></ul></div></section>
+    <!-- /more -->
+    <section class="why" data-scene="a" data-tone="dark" id="why" aria-labelledby="why-h">
+      <div class="wrap">
+        <h2 id="why-h">Many tools copy your data first. 4iG goes to it.</h2>
+        <div class="why-points">
+          <div><h3>Works in place</h3><p>Act on data where it already lives. No extra copy to store, secure or explain in court.</p></div>
+          <div><h3>Runs where you need it</h3><p>Install it on your own premises or in the cloud, to suit your security rules.</p></div>
+        </div>
+        <dl class="figures">
+          <div><dt>data connectors</dt><dd>50+</dd></div>
+          <div><dt>personal data definitions</dt><dd>600+</dd></div>
+          <div><dt>retention policies</dt><dd>1500+</dd></div>
+          <div><dt>petabytes under management</dt><dd>10+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" data-scene="b" data-tone="dark" id="contact" aria-labelledby="contact-h">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-h">See 4iG on a problem like yours</h2>
+          <p class="lead">Tell us what you are dealing with and we will tailor the demo to it.</p>
+          <h3 class="certs-h">Independently certified</h3>
+          <ul class="certs">
+            <li><img src="/assets/iso-27001.png" alt="Certified ISO 27001, Bureau Veritas" width="738" height="205" loading="lazy"></li>
+            <li><img src="/assets/iso-27701.png" alt="Certified ISO/IEC 27701:2019, Bureau Veritas" width="737" height="205" loading="lazy"></li>
+            <li><img src="/assets/iso-42001.png" alt="System certified ISO 42001:2023, Quality Austria Central Asia" width="369" height="103" loading="lazy"></li>
+            <li><img src="/assets/iso-9001.png" alt="Certified ISO 9001, Bureau Veritas" width="600" height="205" loading="lazy"></li>
+          </ul>
+        </div>
+        <app-contact-form submitLabel="Book a demo" />
+      </div>
+    </section>

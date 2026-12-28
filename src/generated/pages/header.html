@@ -1,0 +1,18 @@
+<!-- Made by tools/sync.mjs from the demo. Change the demo, then run: npm run sync -->
+<header class="top" id="top" data-tone="dark">
+    <div class="wrap">
+      <a class="logo inf" routerLink="/" aria-label="Infinnium home"><svg aria-hidden="true"><use href="#logo-inf"/></svg></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-products" [class.here]="section() === 'products'">Products</button>
+          <div class="drop-panel" id="m-products"><a routerLink="/products/4ig"><b>4iG®</b><span>The platform. Find, sort and act on data where it lives.</span></a><a routerLink="/products/breach-profiler"><b>BreachProfiler™</b><span>After a breach, find out whose data was in there.</span></a><a routerLink="/products/obscure-pi"><b>ObscurePI®</b><span>Hide personal data inside the original file.</span></a></div></div>
+        <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-solutions" [class.here]="section() === 'solutions'">Solutions</button>
+          <div class="drop-panel two" id="m-solutions"><a routerLink="/solutions/data-mapping"><b>Data mapping</b></a><a routerLink="/solutions/unified-information-governance"><b>Information governance</b></a><a routerLink="/solutions/unified-archival"><b>Archival</b></a><a routerLink="/solutions/data-retention"><b>Retention</b></a><a routerLink="/solutions/legal-hold"><b>Legal hold</b></a><a routerLink="/solutions/eDiscovery"><b>eDiscovery</b></a><a routerLink="/solutions/data-protection"><b>Data requests (DSAR)</b></a><a routerLink="/solutions/automated-redaction"><b>Redaction</b></a><a routerLink="/solutions/breach-response"><b>Breach response</b></a><a routerLink="/solutions/data-disposition"><b>Disposition</b></a><a class="all" routerLink="/solutions"><b>See all solutions</b></a></div></div>
+        <a routerLink="/partner" routerLinkActive ariaCurrentWhenActive="page">Become a partner</a>
+        <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-resources" [class.here]="section() === 'resources'">Resources</button>
+          <div class="drop-panel" id="m-resources"><a routerLink="/resources/news-and-events"><b>News and events</b><span>What is new at Infinnium.</span></a></div></div>
+        <a routerLink="/aboutUs" routerLinkActive ariaCurrentWhenActive="page">About us</a>
+        <a class="btn" routerLink="/contactUs">Contact</a>
+      </nav>
+    </div>
+  </header>
